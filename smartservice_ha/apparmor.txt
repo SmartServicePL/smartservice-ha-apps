@@ -58,6 +58,8 @@ profile smartservice_ha flags=(attach_disconnected,mediate_deleted) {
   /homeassistant/custom_components/** rw,
   /homeassistant/.storage/hacs.repositories r,
   /data/smartservice-integracje.json rw,
+  /data/smartservice-nas.json rw,
+  /data/smartservice-nas.json.tmp rw,
   /data/pin-propozycja.json rw,
   /data/pin-propozycja.json.tmp rw,
   /data/konfiguratory.json rw,

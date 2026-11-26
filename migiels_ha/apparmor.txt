@@ -118,6 +118,8 @@ profile migiels_ha flags=(attach_disconnected,mediate_deleted) {
   /data/migiels-offgrid-kroki-soc.json.tmp rw,
   /data/migiels-tze-zastapione.json rw,
   /data/migiels-tze-zastapione.json.tmp rw,
+  /data/migiels-magazyn-slot.json rw,
+  /data/migiels-magazyn-slot.json.tmp rw,
   /data/migiels-siec-odlaczona.json rw,
   /data/migiels-siec-odlaczona.json.tmp rw,
   /data/migiels-schladzanie.json rw,

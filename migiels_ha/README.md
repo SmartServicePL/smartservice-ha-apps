@@ -10,8 +10,10 @@ z sieci) sterują automatyzacje Home Assistant, które MIGIELS przygotowuje
 z danych kreatora. Każda zaczyna w podglądzie — tylko zapisuje w dzienniku,
 co by zrobiła. Sterowanie włącza administrator, świadomie i osobno dla każdej
 automatyzacji; wyjście ze sterowania przywraca bezpieczny stan albo stan
-sprzed włączenia. MIGIELS działa w całości lokalnie; Twoje dane nie są nigdzie
-wysyłane.
+sprzed włączenia. Obliczenia i sterowanie działają w Twoim Home Assistant. Do
+Smart Service trafia tylko to, czego wymaga połączenie z kontem (licencja
+i skrót identyfikatora urządzenia), a za Twoją zgodą — anonimowe statystyki do
+nauki MIGIELS.
 
 ## Co pokazuje
 
