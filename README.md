@@ -116,13 +116,13 @@ Ogrzewanie, ciepła woda i energia z PV liczone na danych Twojego domu.
 
 ---
 
-## Co nowego w 1.15.16
+## Co nowego w 1.15.17
 
-- **Przeniesienie licencji MIGIELS** na nowy sprzęt — samodzielnie, w panelu klienta.
-- **Twoja ręczna zmiana temperatury** w pokoju zostaje do końca bloku harmonogramu — z aplikacji, panelu albo pokrętłem na termostacie.
-- **Magazyn energii bez ustawiania:** MIGIELS sam poprawia jego pojemność z pomiarów z ostatnich 14 dni, a granicę rozładowania zawsze trzyma falownik.
-- **Ładowanie magazynu z sieci z ochroną przyłącza** (zabezpieczenie przedlicznikowe i moc umowna).
-- **Kreator taryfy** rozróżnia cennik sprzedawcy i taryfę zatwierdzoną przez Prezesa URE.
+- **Tryb „Pełne auto” ogrzewania** z suwakiem Oszczędność ↔ Komfort — MIGIELS najpierw pokazuje swój plan, a dopiero potem steruje.
+- **Taryfa dynamiczna (RCE)** z ceną z Twojej umowy: podajesz marżę, opłatę i grupę dystrybucji.
+- **Karta „Jak płacić mniej za prąd”** — ile zaoszczędzisz rocznie i w jakich krokach.
+- **Ładowanie magazynu z sieci z zapasem** na droższe godziny, także z magazynem Victron.
+- **Smart Service HA:** oświetlenie uczy się Twoich nawyków, a czujnik ruchu oznaczony jako „widzi zwierzęta” nie zapala światła w nocy i nie wyzwala alarmu.
 
 Pełna lista zmian jest w każdej aplikacji, w zakładce „Dziennik zmian”.
 

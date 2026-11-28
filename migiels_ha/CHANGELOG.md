@@ -1,5 +1,29 @@
 # Lista zmian
 
+## 1.15.17 — 27 listopada 2026
+
+### Nowe
+- Tryb „Pełne auto” ogrzewania z suwakiem Oszczędność ↔ Komfort: MIGIELS sam dobiera obniżenia, nieobecność i dogrzanie. Na razie pokazuje swój plan, zanim zacznie sterować.
+- Taryfa dynamiczna (RCE): podajesz marżę i opłatę z umowy oraz grupę dystrybucji, a MIGIELS liczy Twoją cenę w każdej godzinie, dla której znane są już ceny RCE.
+- Karta „Jak płacić mniej za prąd”: ile zaoszczędzisz rocznie i w jakich krokach — taryfa, grupa, ładowanie magazynu.
+- Konfiguracja → Czujniki i urządzenia: każdy system w trzech częściach — czujniki, urządzenia i ustawienia; każde ustawienie zmienisz jednym pytaniem.
+- TRUE Zero Export: na kaflu kroki włączania z widocznym powodem i testem odliczania; ustawienia jak w kreatorze, także jako krok sekcji Energia.
+- Zapotrzebowanie na ciepło: od pierwszego dnia punkt wyjścia z danych publicznych, dopóki MIGIELS nie nauczy się Twojego domu, oraz porównanie krzywej grzewczej z podobnymi domami.
+
+### Ulepszenia
+- Ładowanie magazynu z sieci w tanich godzinach przy taryfie ze strefami zostawia zapas na droższe godziny: noc ładuje na poranek, tańsze okno dnia na wieczór, a zapas liczony jest z trafności prognoz Twojego domu.
+- Jeden niedogrzany pokój nie trzyma już kotła dla całego domu; MIGIELS mówi wprost, gdy grzejnik w pokoju jest za słaby.
+- Po powrocie do domu ogrzewanie rusza od razu.
+
+### Poprawki
+- TRUE Zero Export przy falowniku Deye poprawnie odróżnia ładowanie z sieci od zwykłej pracy.
+- Tańsze ładowanie magazynu Victron z sieci działa także wtedy, gdy integracja nie podaje stanu aktywnego wejścia AC — MIGIELS rozpoznaje podłączoną sieć po napięciu.
+- Jedna pojemność magazynu we wszystkich obliczeniach.
+- Data końca okresu próbnego w MIGIELS jest zawsze ta sama co w panelu klienta.
+
+### Po aktualizacji
+- Nic do zrobienia. Ładowanie z sieci i TRUE Zero Export włączysz w Konfiguracji, gdy zechcesz.
+
 ## 1.15.16 — 21 listopada 2026
 
 ### Ulepszenia
@@ -65,24 +89,3 @@
 
 ### Po aktualizacji
 - Jeśli korzystasz z ładowania magazynu z sieci: uzupełnij w kreatorze krok „Przyłącze do sieci” (dane znajdziesz na fakturze za prąd). Do tego czasu ładowanie z sieci czeka — przypomni o tym powiadomienie i Diagnostyka.
-
-## 1.15.12 — 18 listopada 2026
-
-### Nowe
-- TRUE Zero Export: gdy przekaźnikiem steruje już Twoja automatyzacja, wybierasz „Zostaw moją” albo „Zastąp” — MIGIELS wyłączy ją na czas sterowania i włączy z powrotem, gdy wyłączysz sterowanie albo usuniesz MIGIELS.
-
-### Ulepszenia
-- Gdy w czasie wyjazdu ktoś jest w domu, MIGIELS nie obniża temperatury i pokazuje to wprost: „Wyjazd wstrzymany — ktoś jest w domu, temperatura nie jest obniżana”. Obniżenie rusza samo, gdy dom będzie pusty.
-- Gdy któryś pokój nie dogrzewa się do nastawy, MIGIELS podnosi temperaturę wody w grzejnikach przy każdej pogodzie — także w mrozy, a nie tylko powyżej 7 °C (przy włączonym sterowaniu, najwyżej o 6 °C ponad krzywą grzewczą).
-- Powiadomienia MIGIELS mówią w tytule, co się stało (np. „Błąd kotła”, „Brak prądu z sieci”), wskazują, który administrator ma szczegóły, a podsumowania dnia, tygodnia i miesiąca są czytelnie podzielone na linie.
-- Przy awarii sieci wskazówkę „Co zrobić” dostają dorośli domownicy, a dzieci tylko informację o tym, co się stało.
-- Porównanie taryf odróżnia taryfę URE od cennika standardowego sprzedawcy i mówi, czego porównanie nie obejmuje.
-
-### Poprawki
-- Zmiany w ustawieniach (np. harmonogram ogrzewania) nie przepadają już przy chwilowym przeciążeniu — MIGIELS ponawia zapis, a gdy się nie uda, strona pokazuje ustawienia, które naprawdę są zapisane.
-- Ładowanie i rozładowanie magazynu „dzisiaj” nie jest już liczone podwójnie, gdy falownik zeruje swoje liczniki o północy.
-- TRUE Zero Export odłącza dom od sieci tylko przy świeżych danych z falownika, a krótkie mignięcie błędu przy działającej sieci trafia wyłącznie do Diagnostyki.
-- Po nocnej awarii sieci powiadomienie „Sieć wróciła” przychodzi rano i nie zostawia na telefonie przypiętego „Sieć odłączona”.
-
-### Po aktualizacji
-- Nic do zrobienia.

@@ -1,5 +1,18 @@
 # Smart Service HA — historia zmian
 
+## 1.9.37 — 27 listopada 2026
+
+### Nowe
+- Autonaprawa sama zabezpiecza odczyt ustawień falownika Deye w integracji Solarman — z kopią poprzednich ustawień i przyciskiem „Cofnij”.
+- Oświetlenie samodzielne: moduł uczy się czasu gaszenia, jasności i barwy z Twoich nawyków, a czujnik obecności stroi się sam małymi krokami.
+- Czujnik ruchu „widzi zwierzęta” ustawisz w module oświetlenia i w czujnikach alarmu — taki czujnik nie zapala światła w ciszy nocnej i nie wyzwala alarmu włamania.
+
+### Ulepszenia
+- Twoje zgody na udostępnianie danych i pomoc w ulepszaniu obliczeń trafiają do MIGIELS bezpieczniejszą drogą.
+
+### Po aktualizacji
+- Nic do zrobienia.
+
 ## 1.9.36 — 21 listopada 2026
 
 ### Ulepszenia
@@ -63,22 +76,6 @@
 - Robot i kosiarka Worx opisują błędy zwykłymi słowami, a komunikaty nawadniania i kosiarki nie zaśmiecają już powiadomień Home Assistant.
 - Edycja modułu w ustawieniach nie zamyka się już, gdy w tle trwa aktualizacja, a niezapisane zmiany nie przepadają.
 - Żarówki, które przy włączeniu z ustawioną jasnością zostawały zgaszone, zapalają się teraz zawsze, a lampy zapalają się także wtedy, gdy czujnik pokazuje jasność równą progowi.
-
-### Po aktualizacji
-- Nic do zrobienia.
-
-## 1.9.32 — 18 listopada 2026
-
-### Ulepszenia
-- Powiadomienia mówią w tytule, co się stało (np. „Pranie zakończone”, „Awaria czujnika”) — także od robota, kosiarki, nawadniania i dzieci — a w osobnej linii podpowiadają, co zrobić.
-- Gdy robot sprzątający wstrzyma sprzątanie, Smart Service HA sam próbuje je wznowić po 1, 5 i 10 minutach.
-- Domownicy → Obecność pokazuje, kto teraz sprawia, że dom jest uznany za zajęty i skąd to wiadomo, a po 3 dobach bez zmiany lokalizacji ostrzega.
-- Oświetlenie w trybie „Jak cisza nocna domu” i nocne uzbrajanie alarmu kierują się godzinami ciszy nocnej, a nie tylko przełącznikiem „Dobranoc”.
-- Gdy usuniesz MIGIELS, Smart Service HA sam włączy z powrotem automatyzacje przekaźnika, które MIGIELS wyłączył przez „Zastąp”.
-
-### Poprawki
-- Kreator modułów po wyborze przechodzi do następnego kroku, a lista lamp nie przewija się już na górę.
-- Nowa instalacja: ustawienia MIGIELS w Smart Service HA otwierają się od razu na pierwszej konfiguracji, zamiast zatrzymywać się na „Przygotowuję ustawienia…”.
 
 ### Po aktualizacji
 - Nic do zrobienia.

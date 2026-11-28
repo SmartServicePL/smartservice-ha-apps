@@ -116,13 +116,13 @@ Heating, hot water and solar energy, calculated from your home's own data.
 
 ---
 
-## What's new in 1.15.16
+## What's new in 1.15.17
 
-- **Move your MIGIELS licence** to new hardware yourself, in the customer panel.
-- **Your manual temperature change** in a room stays until the end of the schedule block — from the app, the panel or the thermostat knob.
-- **Energy storage without setup:** MIGIELS corrects its capacity from the last 14 days of measurements, and the inverter always keeps the discharge limit.
-- **Charging the battery from the grid protects your connection** (main fuse and contracted power).
-- **The tariff wizard** tells a supplier's price list apart from a tariff approved by the energy regulator (URE).
+- **"Full auto" heating mode** with an Economy ↔ Comfort slider — MIGIELS shows its plan first and only then takes control.
+- **Dynamic tariff (RCE)** with the price from your contract: enter the margin, the fee and the distribution group.
+- **"How to pay less for electricity" card** — how much you save per year and in which steps.
+- **Charging the battery from the grid with a reserve** for the more expensive hours, also with a Victron battery.
+- **Smart Service HA:** lighting learns your habits, and a motion sensor marked "sees pets" does not switch the light on at night or trigger the alarm.
 
 The full changelog is in each app, on the "Changelog" tab.
 
