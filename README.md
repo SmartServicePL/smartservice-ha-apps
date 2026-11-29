@@ -105,7 +105,7 @@ Ogrzewanie, ciepła woda i energia z PV liczone na danych Twojego domu.
 | | |
 |---|---|
 | **Energia** | Produkcja PV, zużycie, sieć i magazyn na żywo. **Nadwyżka OZE dla grzałek** 230 V i DC (z banku energii), także przy Zero Export i pracy wyspowej. Grzałki biorą tylko bieżącą nadwyżkę z paneli. |
-| **TRUE Zero Export** | Pewność, że energia nie trafi do sieci: zewnętrzny, fizyczny rozłącznik, sterowany tylko na świeżych danych z falownika. Bez rozłącznika działa podgląd. |
+| **TRUE Zero Export** | Pewność, że energia nie trafi do sieci: dom odłącza się od sieci zewnętrznym rozłącznikiem (Deye) albo przełącznikiem w falowniku Victron, tylko na świeżych danych z falownika. Bez tego działa podgląd. |
 | **Ogrzewanie** | Krzywa grzewcza, potrzeby pomieszczeń, głowice TRV i węzły cieplne Danfoss ECL. **Autopilot ciepła** obniża temperaturę tylko wtedy, gdy to się opłaca i rano zdąży dogrzać na czas. Włącza go administrator po próbie w danym domu. |
 | **Wyjazd** | Obniża temperaturę pod nieobecność i wstrzymuje obniżenie, gdy ktoś jest w domu. |
 | **Ciepła woda** | Temperatura zasobnika, praca grzałek, czas do celu i udział energii z OZE. |
@@ -116,13 +116,13 @@ Ogrzewanie, ciepła woda i energia z PV liczone na danych Twojego domu.
 
 ---
 
-## Co nowego w 1.15.17
+## Co nowego w 1.15.18
 
-- **Tryb „Pełne auto” ogrzewania** z suwakiem Oszczędność ↔ Komfort — MIGIELS najpierw pokazuje swój plan, a dopiero potem steruje.
-- **Taryfa dynamiczna (RCE)** z ceną z Twojej umowy: podajesz marżę, opłatę i grupę dystrybucji.
-- **Karta „Jak płacić mniej za prąd”** — ile zaoszczędzisz rocznie i w jakich krokach.
-- **Ładowanie magazynu z sieci z zapasem** na droższe godziny, także z magazynem Victron.
-- **Smart Service HA:** oświetlenie uczy się Twoich nawyków, a czujnik ruchu oznaczony jako „widzi zwierzęta” nie zapala światła w nocy i nie wyzwala alarmu.
+- **Jeden plan magazynu na całą dobę** z cen prądu: w każdej godzinie MIGIELS decyduje, czy ładować z sieci w najtańszej strefie, trzymać energię na droższe godziny (falownik Deye), czy zasilać dom z magazynu. Plan widać na wykresie w Prognozach.
+- **TRUE Zero Export z falownikiem Victron:** MIGIELS odłącza dom od sieci przełącznikiem w falowniku, bez dodatkowego przekaźnika, tylko gdy magazyn ma zapas na noc i nigdy w ciszy nocnej.
+- **TRUE Zero Export z falownikiem Deye** działa od razu po włączeniu, bez 14 dni czekania, a kafel mówi jednym zdaniem, dlaczego dom jest teraz na sieci albo na magazynie.
+- **Ładowanie magazynu z sieci od pierwszego dnia:** dopóki MIGIELS nie pozna trafności prognoz Twojego domu, zostawia większy zapas na droższe godziny.
+- **Diagnostyka** mówi, co wyłączyć, gdy falownik Deye ma włączony tryb „Off Grid”, i nie pokazuje już „Kocioł nie grzeje”, gdy kocioł pracuje.
 
 Pełna lista zmian jest w każdej aplikacji, w zakładce „Dziennik zmian”.
 

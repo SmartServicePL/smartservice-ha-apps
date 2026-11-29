@@ -1,5 +1,13 @@
 # Smart Service HA — historia zmian
 
+## 1.9.38 — 28 listopada 2026
+
+### Poprawki
+- Poprawki stabilności i wydajności.
+
+### Po aktualizacji
+- Nic do zrobienia.
+
 ## 1.9.37 — 27 listopada 2026
 
 ### Nowe
@@ -53,29 +61,6 @@
 
 ### Poprawki
 - Modułów możesz dodać, ile chcesz — zniknął limit 16, przez który „Dodaj” było wyszarzone. Pralka, suszarka i rolety zostają po jednej na dom.
-
-### Po aktualizacji
-- Nic do zrobienia.
-
-## 1.9.33 — 20 listopada 2026
-
-### Nowe
-- Doświetlanie za dnia: lampy ze ściemnianiem świecą tylko tyle, ile brakuje światła (5–55 %), a nie pełną mocą.
-- Robot sprzątający wybiera pory, gdy nikogo nie ma w domu albo dzieci są w szkole (plan lekcji), nie rusza tuż po czyimś powrocie ani po restarcie Home Assistant, a przy kuwecie sprząta najwyżej 2 razy na dobę.
-
-### Ulepszenia
-- Schody i korytarze po zmroku: ciemność rozpoznawana jest także z czujnika światła na zewnątrz, więc światło innej lampy nie blokuje już zapalenia; noc w pomieszczeniu liczona jak cisza nocna domu albo według własnych godzin.
-- Obecność: telefon w domu, który od ponad 6 godzin nie podaje położenia, jest pokazany jako „brak lokalizacji” i dalej liczy się jako „w domu”; po dobie stan domu to „niepewne”, a ogrzewanie nie jest wtedy obniżane.
-- Sygnał życia sprawdza także sam Home Assistant i jest proponowany w konfiguratorze alarmu.
-- Zmiany ustawień modułów zrobione w Home Assistant nie przepadają — panel je przejmuje.
-- Powiadomienia: dzieci dostają tylko informację i ostrzeżenia o zagrożeniu, usterki techniczne trafiają domyślnie do dorosłych, a w „Dzieci” wybierzesz odbiorców także w domu z dziećmi. Rodzice dostają pilne powiadomienie, gdy telefon dziecka w drodze do szkoły nie podaje położenia.
-- Usterki czujników, robota i kuwety zgłaszane są dopiero po potwierdzeniu — bez fałszywych alarmów po restarcie albo aktualizacji.
-- Zakładka MIGIELS mówi, że MIGIELS się uruchamia albo jest zatrzymany, i pozwala go uruchomić; „Mój bank” dziecka pokazuje ocenę i przedmiot.
-
-### Poprawki
-- Robot i kosiarka Worx opisują błędy zwykłymi słowami, a komunikaty nawadniania i kosiarki nie zaśmiecają już powiadomień Home Assistant.
-- Edycja modułu w ustawieniach nie zamyka się już, gdy w tle trwa aktualizacja, a niezapisane zmiany nie przepadają.
-- Żarówki, które przy włączeniu z ustawioną jasnością zostawały zgaszone, zapalają się teraz zawsze, a lampy zapalają się także wtedy, gdy czujnik pokazuje jasność równą progowi.
 
 ### Po aktualizacji
 - Nic do zrobienia.

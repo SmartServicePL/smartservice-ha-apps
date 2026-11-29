@@ -1,5 +1,24 @@
 # Lista zmian
 
+## 1.15.18 — 28 listopada 2026
+
+### Nowe
+- Jeden plan magazynu z cen prądu na całą dobę: w każdej godzinie MIGIELS decyduje, czy ładować z sieci w najtańszej strefie, trzymać energię na droższe godziny (falownik Deye), czy zasilać dom z magazynu — na wykresie w Prognozach → „Plan ładowania magazynu” widać poziom magazynu, strefy cen, prognozę słońca i to, co dzieje się teraz.
+- TRUE Zero Export Victron: MIGIELS sam odłącza dom od sieci przełącznikiem w falowniku Victron (bez dodatkowego przekaźnika), tylko gdy magazyn ma zapas na noc, nigdy w ciszy nocnej i nigdy z oddawaniem prądu do sieci.
+
+### Ulepszenia
+- TRUE Zero Export Deye odłącza dom od sieci według tego samego planu, wyłącznie w godzinach, w których magazyn i tak zasila dom, i działa od razu po włączeniu, bez 14 dni czekania.
+- Kafel TRUE Zero Export mówi jednym zdaniem, dlaczego dom jest teraz na sieci albo na magazynie i do kiedy.
+- Ładowanie z sieci działa od pierwszego dnia — dopóki MIGIELS nie pozna trafności prognoz Twojego domu, zostawia większy zapas na droższe godziny, a przy taryfie ze strefami zaczyna i kończy ładowanie z kwadransem zapasu.
+
+### Poprawki
+- Gdy falownik Deye ma włączony tryb „Off Grid”, MIGIELS nie planuje ładowania z sieci, którego falownik i tak by nie wykonał, a Diagnostyka mówi, co wyłączyć — mówi też wprost, gdy plan ładuje magazyn, a falownik od 10 minut nie ładuje.
+- Ostrzeżenie o konflikcie z Twoją automatyzacją nie pojawia się już, gdy automatyzacja steruje tylko urządzeniem, które ją uruchomiło, a nie urządzeniem MIGIELS.
+- Diagnostyka nie pokazuje już „Kocioł nie grzeje” ani „Dom nie jest ogrzewany”, gdy kocioł pracuje, a czujnik na rurze pokazuje kilka stopni mniej niż kocioł.
+
+### Po aktualizacji
+- Jeśli Diagnostyka pokaże, że falownik Deye ma włączony tryb „Off Grid”, wyłącz przełącznik „Off Grid” falownika w Home Assistant, żeby ładowanie magazynu z sieci zaczęło działać.
+
 ## 1.15.17 — 27 listopada 2026
 
 ### Nowe
@@ -68,24 +87,3 @@
 
 ### Po aktualizacji
 - Nic do zrobienia.
-
-## 1.15.13 — 20 listopada 2026
-
-### Nowe
-- Ładowanie magazynu z sieci z ochroną przyłącza: nowy krok kreatora „Przyłącze do sieci” (przyłącze 1- lub 3-fazowe, zabezpieczenie przedlicznikowe i moc umowna z faktury) — tanie ładowanie razem z poborem domu nie przekroczy zabezpieczenia.
-- Ładowanie z sieci działa także z Victron ESS: MIGIELS korzysta z jednego wolnego miejsca w harmonogramie i ustępuje, gdy ładujesz ręcznie.
-- Edytor harmonogramu ogrzewania pokazuje przy każdym obniżeniu, ile ≈ zł miesięcznie ono daje — albo że się nie opłaca — liczone z tego, jak szybko stygną Twoje pokoje.
-- „Dodaj system” w Konfiguracji instalacji: ogrzewanie, ciepłą wodę albo energię dodasz w każdej chwili, bez przechodzenia całego kreatora.
-
-### Ulepszenia
-- Błąd kotła i przypomnienie o przeglądzie przychodzą dopiero wtedy, gdy się potwierdzą — chwilowy brak odczytu nie jest już usterką. Usterki techniczne trafiają domyślnie tylko do dorosłych.
-- TRUE Zero Export: przy wyłączaniu sterowania kafel pokazuje, że dom wraca do sieci, a przywrócone automatyzacje nie są już pokazywane jako wyłączone. Po włączeniu sterowania kafel nie prosi już niepotrzebnie o uzupełnienie pomocnika zabezpieczenia, a chwilowy brak odczytu po starcie Home Assistant nie włącza Twoich automatyzacji obok sterowania MIGIELS.
-- Komunikaty licencji są spokojne i rzeczowe: po wymianie sprzętu albo przywróceniu kopii MIGIELS działa bez zmian, a licencja odświeża się sama po połączeniu.
-
-### Poprawki
-- Kreator nie podsuwa już czujnika zasilania Raspberry Pi jako alarmu falownika, a taryfa „Nie wiem” nie prowadzi przez puste kroki.
-- W „Taryfa i cena” na węższym ekranie kwoty nie nachodzą już na nazwę cennika.
-- Sprostowanie do 1.15.12: podnoszenie temperatury wody w grzejnikach, gdy pokój nie dogrzewa się do nastawy, działa od 1.15.12 także w mrozy — wcześniej tylko powyżej 7 °C na zewnątrz. W opisie 1.15.12 było odwrotnie.
-
-### Po aktualizacji
-- Jeśli korzystasz z ładowania magazynu z sieci: uzupełnij w kreatorze krok „Przyłącze do sieci” (dane znajdziesz na fakturze za prąd). Do tego czasu ładowanie z sieci czeka — przypomni o tym powiadomienie i Diagnostyka.

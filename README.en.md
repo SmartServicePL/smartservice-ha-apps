@@ -105,7 +105,7 @@ Heating, hot water and solar energy, calculated from your home's own data.
 | | |
 |---|---|
 | **Energy** | Live solar production, consumption, grid and battery. **Renewable surplus for heaters**, 230 V and DC (from the battery bank), including Zero Export and off-grid operation. Heaters use only the current solar surplus. |
-| **TRUE Zero Export** | Certainty that no energy reaches the grid: an external, physical disconnector, switched only on fresh inverter data. Without one, it runs in preview. |
+| **TRUE Zero Export** | Certainty that no energy reaches the grid: the home is disconnected from the grid by an external disconnector (Deye) or by the switch in the Victron inverter, only on fresh inverter data. Without one, it runs in preview. |
 | **Heating** | Heating curve, room demand, TRV valves and Danfoss ECL heat substations. **Heat Autopilot** lowers the temperature only when it pays off and it can reheat on time in the morning. The administrator turns it on after a trial in the home. |
 | **Away mode** | Lowers the temperature while you are away and holds off while someone is at home. |
 | **Hot water** | Tank temperature, heater operation, time to target and share of renewable energy. |
@@ -116,13 +116,13 @@ Heating, hot water and solar energy, calculated from your home's own data.
 
 ---
 
-## What's new in 1.15.17
+## What's new in 1.15.18
 
-- **"Full auto" heating mode** with an Economy ↔ Comfort slider — MIGIELS shows its plan first and only then takes control.
-- **Dynamic tariff (RCE)** with the price from your contract: enter the margin, the fee and the distribution group.
-- **"How to pay less for electricity" card** — how much you save per year and in which steps.
-- **Charging the battery from the grid with a reserve** for the more expensive hours, also with a Victron battery.
-- **Smart Service HA:** lighting learns your habits, and a motion sensor marked "sees pets" does not switch the light on at night or trigger the alarm.
+- **One battery plan for the whole day** based on electricity prices: every hour MIGIELS decides whether to charge from the grid in the cheapest zone, hold the energy for the more expensive hours (Deye inverter) or power the home from the battery. The plan is shown on a chart in Forecasts.
+- **TRUE Zero Export with a Victron inverter:** MIGIELS disconnects the home from the grid with the inverter's own switch, with no extra relay, only when the battery has enough left for the night and never during quiet hours.
+- **TRUE Zero Export with a Deye inverter** works right after you turn it on, with no 14-day wait, and the tile says in one sentence why the home is on the grid or on the battery right now.
+- **Charging the battery from the grid from day one:** until MIGIELS learns how accurate the forecasts for your home are, it keeps a larger reserve for the more expensive hours.
+- **Diagnostics** tells you what to switch off when the Deye inverter has "Off Grid" mode on, and no longer shows "Boiler not heating" while the boiler is running.
 
 The full changelog is in each app, on the "Changelog" tab.
 
